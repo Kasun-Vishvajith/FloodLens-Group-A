@@ -1,12 +1,12 @@
 # FloodLens release report
 
-Generated from release **20261219T065849Z-9db58f30**.
+Generated from release **20261220T070634Z-fd15f50f**.
 
 ## Coverage
 
-- Archive: **2016-01-01 to 2026-12-18** (UTC daily records).
+- Archive: **2016-01-01 to 2026-12-19** (UTC daily records).
 - Reference locations: **25** Sri Lankan districts / monitoring points.
-- Daily rows: **100,125**; valid discharge rows: **92,115**.
+- Daily rows: **100,150**; valid discharge rows: **92,138**.
 - Original hourly evidence: **2,346,600** rows (the compact deployable release stores daily data).
 - Detected episodes: **736** using the 99th-percentile signal rule.
 
